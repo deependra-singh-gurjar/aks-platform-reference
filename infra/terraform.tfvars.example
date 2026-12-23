@@ -1,0 +1,12 @@
+environment_name = "portfolio"
+location         = "westeurope"
+
+private_cluster_enabled = true
+enable_managed_grafana  = true
+
+vnet_address_space = ["10.40.0.0/16"]
+aks_subnet_prefixes = ["10.40.0.0/20"]
+service_cidr        = "10.41.0.0/16"
+dns_service_ip      = "10.41.0.10"
+pod_cidr            = "10.42.0.0/16"
+

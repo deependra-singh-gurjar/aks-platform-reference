@@ -1,0 +1,16 @@
+name: aks-platform-reference
+metadata:
+  template: personal-reference-architecture@1.0.0
+infra:
+  provider: terraform
+  path: ./infra
+services:
+  platform-api:
+    project: ./app
+    language: python
+    host: aks
+    docker:
+      path: ./Dockerfile
+    k8s:
+      deploymentPath: ./charts/platform-api
+
